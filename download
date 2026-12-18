@@ -1,0 +1,16 @@
+# HSSC-relational-information: conservative public-release allowlist.
+# Ignore everything unless explicitly approved below. This protects against
+# accidental staging of licensed data, generated outputs and private files.
+/*
+!/.gitignore
+!/README.md
+!/LLMAKG_script.py
+!/pykEmb_TempRelRankKG.ipynb
+!/MODEL_IMPLEMENTATION.md
+!/data/
+/data/*
+!/data/README.md
+
+# Before adding new public files, review their contents and explicitly allow
+# their paths. Ignoring a file does not remove it from existing Git history.
+# Never force-add licensed data, credentials, or unreviewed notebook outputs.
